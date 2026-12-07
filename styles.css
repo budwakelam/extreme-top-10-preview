@@ -255,3 +255,36 @@ footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 28px 0 90
   .rank-table td.cmp { text-align: left; padding-bottom: 12px; }
   .tray-text { font-size: .85rem; }
 }
+
+/* ---- biggest questions ---- */
+.q-hero { border-bottom: 1px solid var(--line); background: var(--bg2); }
+.q-hero-in { display: grid; grid-template-columns: 300px 1fr; gap: 32px; align-items: center; padding: 44px 20px; }
+.q-hero-img { width: 100%; border-radius: var(--radius); border: 1px solid var(--line); display: block; }
+.q-title { font-size: clamp(1.9rem, 4.5vw, 3rem); }
+.q-edition-line { color: var(--muted); margin-top: 14px; }
+.q-how { margin: 44px 0 8px; }
+.q-list { display: grid; gap: 18px; margin: 26px 0; }
+.q-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; }
+.q-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.q-num { font-family: "Arial Narrow", Impact, sans-serif; font-size: 1.7rem; font-weight: 800; color: var(--orange); }
+.conf { background: var(--panel2); border: 1px solid var(--orange); color: var(--amber);
+  font-weight: 700; font-size: .8rem; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+.q-card h3 { font-size: 1.35rem; text-transform: none; letter-spacing: 0; margin-bottom: 10px; }
+.q-card p { margin: 8px 0; color: #ddd5c6; }
+.q-card p strong { color: var(--text); }
+.q-call { background: var(--panel2); border-left: 4px solid var(--orange); border-radius: 8px; padding: 12px 16px; margin: 14px 0; }
+.q-call-label { display: block; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--amber); font-weight: 800; margin-bottom: 4px; }
+.q-call p { margin: 0; color: var(--text); }
+.q-drift { background: var(--panel); border: 1px dashed var(--line); border-radius: var(--radius); padding: 16px 20px; color: var(--muted); }
+.feature-band { display: grid; grid-template-columns: 180px 1fr; gap: 24px; align-items: center;
+  background: var(--panel); border: 1px solid var(--orange); border-radius: var(--radius);
+  padding: 20px 24px; margin: 44px 0; }
+.feature-band img { width: 100%; border-radius: 10px; display: block; }
+.feature-band h2 { margin-bottom: 6px; }
+.feature-band p { color: var(--muted); margin: 0 0 14px; }
+@media (max-width: 700px) {
+  .q-hero-in { grid-template-columns: 1fr; padding: 28px 20px; }
+  .q-hero-img { max-width: 300px; }
+  .feature-band { grid-template-columns: 1fr; }
+  .feature-band img { max-width: 180px; }
+}
