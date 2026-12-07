@@ -8,7 +8,7 @@ window.EXTREME_DATA = {
       "tile": "chat-reasoning.webp",
       "blurb": "The overall frontier models, ranked by blind human preference.",
       "editorial": false,
-      "primary": "LMArena (Arena) Text leaderboard — blind head-to-head human preference, style-controlled — as republished by BenchLeader, data as of **Dec 7, 2026** (underlying Arena results dated Nov 22, 2026).",
+      "primary": "LMArena (Arena) Text leaderboard — blind head-to-head human preference, style-controlled — as republished by BenchLeader, data as of Dec 7, 2026 (underlying Arena results dated Nov 22, 2026).",
       "cross": "Artificial Analysis Intelligence Index v5 (v5.0.1/v5.0.2), retrieved Dec 7, 2026.",
       "intro": "",
       "noteLabel": "Disagreement note",
@@ -84,7 +84,7 @@ window.EXTREME_DATA = {
           "score": "1502 Elo — LMArena Text",
           "url": "https://claude.ai",
           "why": "Only #8 by chat votes — but see the disagreement note below.",
-          "trend": "**#1 on the Artificial Analysis Intelligence Index v5 at 64.8–65** — the biggest source split on this page."
+          "trend": "#1 on the Artificial Analysis Intelligence Index v5 at 64.8–65 — the biggest source split on this page."
         },
         {
           "rank": 9,
@@ -112,7 +112,7 @@ window.EXTREME_DATA = {
       "tile": "coding.webp",
       "blurb": "Who actually fixes real GitHub issues — SWE-bench Verified.",
       "editorial": false,
-      "primary": "SWE-bench Verified (500 real GitHub issues, graded by repo test suites), scores as synchronized by iternal.ai, current as of **Dec 7, 2026**.",
+      "primary": "SWE-bench Verified (500 real GitHub issues, graded by repo test suites), scores as synchronized by iternal.ai, current as of Dec 7, 2026.",
       "cross": "Epoch AI Benchmarking Hub SWE-bench Verified runs (fixed scaffold); Artificial Analysis FrontierCode 2.0.",
       "intro": "",
       "noteLabel": "Disagreement / caution note",
@@ -216,7 +216,7 @@ window.EXTREME_DATA = {
       "tile": "image-generation.webp",
       "blurb": "Text-to-image, ranked by millions of blind human votes.",
       "editorial": false,
-      "primary": "LMArena (Arena) Text-to-Image Arena — blind human votes, 7.1M+ votes — read via Benchmark Almanac on **Dec 6, 2026** (board dated Nov 29, 2026).",
+      "primary": "LMArena (Arena) Text-to-Image Arena — blind human votes, 7.1M+ votes — read via Benchmark Almanac on Dec 6, 2026 (board dated Nov 29, 2026).",
       "cross": "Artificial Analysis Image Arena Elo (via 17NAS, data Nov 29, 2026).",
       "intro": "",
       "noteLabel": "Disagreement note",
@@ -320,7 +320,7 @@ window.EXTREME_DATA = {
       "tile": "video-generation.webp",
       "blurb": "Text-to-video, ranked by blind human votes.",
       "editorial": false,
-      "primary": "LMArena (Arena) Text-to-Video Arena — blind human votes — read via Benchmark Almanac on **Dec 6, 2026**.",
+      "primary": "LMArena (Arena) Text-to-Video Arena — blind human votes — read via Benchmark Almanac on Dec 6, 2026.",
       "cross": "",
       "intro": "",
       "noteLabel": "Trend note",
@@ -426,7 +426,7 @@ window.EXTREME_DATA = {
       "editorial": true,
       "primary": "",
       "cross": "",
-      "intro": "**⚠️ Editorial ranking — no solid public leaderboard exists for AI music.** There is no LMArena-style arena or standard benchmark for music generation. This ranking synthesizes hands-on review scores from three named sources, retrieved Dec 7, 2026: **iTechGuides** \"Best AI Song Generators in 2026\" (31 tools scored /10, updated Nov 14, 2026), **Official AI Rankings** hands-on scored tests (mid-2026), and **AIWiki**'s best-music-generators guide (verified July 2026).",
+      "intro": "⚠️ Editorial ranking — no solid public leaderboard exists for AI music. There is no LMArena-style arena or standard benchmark for music generation. This ranking synthesizes hands-on review scores from three named sources, retrieved Dec 7, 2026: iTechGuides \"Best AI Song Generators in 2026\" (31 tools scored /10, updated Nov 14, 2026), Official AI Rankings hands-on scored tests (mid-2026), and AIWiki's best-music-generators guide (verified July 2026).",
       "noteLabel": "Disagreement note",
       "note": "iTechGuides ranks Udio #2 on quality (9.1), while Official AI Rankings drops it behind ElevenLabs because the export freeze makes it \"a demo tool, not a production tool.\" Both agree Suno is #1.",
       "entries": [
@@ -455,7 +455,7 @@ window.EXTREME_DATA = {
           "score": "9.1/10 — iTechGuides",
           "url": "https://www.udio.com",
           "why": "Best raw instrumental fidelity and surgical inpainting editing — when you can use it.",
-          "trend": "**Downloads frozen** under its Universal Music licensing transition; several reviewers now rank it below ElevenLabs for that reason alone."
+          "trend": "Downloads frozen under its Universal Music licensing transition; several reviewers now rank it below ElevenLabs for that reason alone."
         },
         {
           "rank": 4,
@@ -528,7 +528,7 @@ window.EXTREME_DATA = {
       "tile": "writing.webp",
       "blurb": "Creative writing, ranked by human votes on stories and poems.",
       "editorial": false,
-      "primary": "LMArena (Arena) Creative Writing leaderboard — pairwise human votes on stories, poems and creative prompts, style-controlled — as republished by BenchLeader, data as of **Dec 7, 2026** (Arena results dated Nov 22, 2026).",
+      "primary": "LMArena (Arena) Creative Writing leaderboard — pairwise human votes on stories, poems and creative prompts, style-controlled — as republished by BenchLeader, data as of Dec 7, 2026 (Arena results dated Nov 22, 2026).",
       "cross": "",
       "intro": "",
       "noteLabel": "Disagreement note",
@@ -634,7 +634,7 @@ window.EXTREME_DATA = {
       "editorial": true,
       "primary": "",
       "cross": "",
-      "intro": "**⚠️ Editorial ranking — no public leaderboard ranks free tiers.** Ranked on what the free plan actually includes (per each vendor's own pages, as checked by TechPilot, Dec 3, 2026, and Grovant, Dec 1, 2026) weighted by the strength of the model you get for $0 (Arena/AA scores cross-referenced). Retrieved Dec 7, 2026.",
+      "intro": "⚠️ Editorial ranking — no public leaderboard ranks free tiers. Ranked on what the free plan actually includes (per each vendor's own pages, as checked by TechPilot, Dec 3, 2026, and Grovant, Dec 1, 2026) weighted by the strength of the model you get for $0 (Arena/AA scores cross-referenced). Retrieved Dec 7, 2026.",
       "noteLabel": "Note",
       "note": "Free tiers change constantly and most vendors don't publish exact limits; the inclusions above are as documented on Dec 1–3, 2026. Google Flow (50 free video credits/day, per TechPilot) is the notable free *video* extra.",
       "entries": [
@@ -736,7 +736,7 @@ window.EXTREME_DATA = {
       "tile": "open-source.webp",
       "blurb": "Open-weights models, ranked on 305 reconciled benchmarks.",
       "editorial": false,
-      "primary": "BenchLeader \"Best open-weights LLM\" index (reconciles 305 benchmarks from 52 publishers; downloadable-weights models only), data as of **Dec 7, 2026**.",
+      "primary": "BenchLeader \"Best open-weights LLM\" index (reconciles 305 benchmarks from 52 publishers; downloadable-weights models only), data as of Dec 7, 2026.",
       "cross": "Artificial Analysis Intelligence Index v5 open-weights scores (via LMSpedia, Dec 4, 2026).",
       "intro": "",
       "noteLabel": "Disagreement note",
@@ -758,7 +758,7 @@ window.EXTREME_DATA = {
           "score": "71.5 — BenchLeader Open-Weights Index",
           "url": "https://huggingface.co/moonshotai",
           "why": "A statistical tie with K3 here — and the AA Index leader (see note).",
-          "trend": "**#1 open model on the AA Intelligence Index v5 at ~46–47.**"
+          "trend": "#1 open model on the AA Intelligence Index v5 at ~46–47."
         },
         {
           "rank": 3,
