@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extreme Top 10 — The Best AI Models, Ranked</title>
+<meta name="description" content="Extreme Top 10 ranks the best AI models in 8 categories — chat, coding, image, video, music, writing, free and open source — from real public benchmark data.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top"><span class="bolt" aria-hidden="true">&#9889;</span> EXTREME <span>TOP 10</span></a>
+    <nav aria-label="Main">
+      <a href="#categories">Rankings</a>
+      <a href="#champions">No. 1s</a>
+      <a href="#compare-view">Compare</a>
+      <a href="#methodology">Methodology</a>
+    </nav>
+    <button type="button" class="icon-btn search-toggle" id="search-toggle" aria-label="Search rankings" aria-expanded="false">&#128269;</button>
+    <span class="stamp-chip">As of Dec 7, 2026</span>
+  </div>
+  <div class="wrap search-panel" id="search-panel" hidden>
+    <label class="search-box"><span aria-hidden="true">&#128269;</span><input type="search" id="global-search" placeholder="Search all 80 models by name…" autocomplete="off" aria-label="Search all models"><span class="search-hint">Esc to close</span></label>
+    <div id="search-results" class="search-results" hidden></div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-img" src="images/hero.webp" alt="Extreme Top 10 — bold orange artwork">
+    <div class="hero-overlay">
+      <p class="eyebrow">The AI rankings, done properly</p>
+      <h1>EXTREME<br>TOP&nbsp;10</h1>
+      <p class="tagline">The best AI models in the world, ranked in 8 categories — from real public benchmark data, not vibes.</p>
+      <p class="hero-cta"><a class="btn" href="#categories">See the rankings &#8595;</a>
+      <a class="btn btn-ghost" href="#methodology">How we rank</a></p>
+      <p class="hero-stamp">Rankings updated Dec 7, 2026</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <p class="freshness"><strong>Rankings as of December 7, 2026.</strong> Sources: LMArena, SWE-bench, Artificial Analysis and others, cited per category.</p>
+
+    <section id="champions" class="champions">
+      <h2>The current champions</h2>
+      <p>Number one in every category, right now.</p>
+      <ul class="champ-list"><li><span class="champ-cat">Chat &amp; Reasoning</span><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 4 Carbon</a><span class="champ-score">1527 Elo — LMArena Text</span></li><li><span class="champ-cat">Coding</span><a href="https://claude.ai" target="_blank" rel="noopener">Claude Opus 4.6</a><span class="champ-score">78.7% — SWE-bench Verified</span></li><li><span class="champ-cat">Image Generation</span><a href="https://chatgpt.com" target="_blank" rel="noopener">GPT-Image-2.5 Sunburst</a><span class="champ-score">1430 — LMArena Text-to-Image</span></li><li><span class="champ-cat">Video Generation</span><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini Omni 1.2 Flash</a><span class="champ-score">1541 — LMArena Text-to-Video</span></li><li><span class="champ-cat">Music &amp; Audio</span><a href="https://suno.com" target="_blank" rel="noopener">Suno (v5.5)</a><span class="champ-score">9.3/10 — iTechGuides; 92/100 — Official AI Rankings</span></li><li><span class="champ-cat">Writing</span><a href="https://claude.ai" target="_blank" rel="noopener">Claude Fable 5.2</a><span class="champ-score">1525 Elo — LMArena Creative Writing</span></li><li><span class="champ-cat">Best Free</span><a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT Free</a><span class="champ-score">Unlimited everyday chat (GPT-6), web search, file uploads, image creation — TechPilot&#x27;s #1 free pick</span></li><li><span class="champ-cat">Open Source</span><a href="https://huggingface.co/moonshotai" target="_blank" rel="noopener">Kimi K3</a><span class="champ-score">71.6 — BenchLeader Open-Weights Index</span></li></ul>
+    </section>
+
+    <section id="categories" class="categories">
+      <h2>Pick a category</h2>
+      <p>Eight lists, eighty models, every score traceable to a named public source.</p>
+      <div class="cat-grid"><a class="cat-card" href="#chat-reasoning">
+        <span class="cat-img"><img src="images/chat-reasoning.webp" alt="Chat &amp; Reasoning" loading="lazy"></span>
+        <span class="cat-body"><span class="cat-num">Top 10 · Chat &amp; Reasoning</span>
+        <span class="cat-blurb">The overall frontier models, ranked by blind human preference.</span>
+        <span class="cat-first">#1 Gemini 4 Carbon</span></span></a><a class="cat-card" href="#coding">
+        <span class="cat-img"><img src="images/coding.webp" alt="Coding" loading="lazy"></span>
+        <span class="cat-body"><span class="cat-num">Top 10 · Coding</span>
+        <span class="cat-blurb">Who actually fixes real GitHub issues — SWE-bench Verified.</span>
+        <span class="cat-first">#1 Claude Opus 4.6</span></span></a><a class="cat-card" href="#image-generation">
+        <span class="cat-img"><img src="images/image-generation.webp" alt="Image Generation" loading="lazy"></span>
+        <span class="cat-body"><span class="cat-num">Top 10 · Image Generation</span>
+        <span class="cat-blurb">Text-to-image, ranked by millions of blind human votes.</span>
+        <span class="cat-first">#1 GPT-Image-2.5 Sunburst</span></span></a><a class="cat-card" href="#video-generation">
+        <span class="cat-img"><img src="images/video-generation.webp" alt="Video Generation" loading="lazy"></span>
+        <span class="cat-body"><span class="cat-num">Top 10 · Video Generation</span>
+        <span class="cat-blurb">Text-to-video, ranked by blind human votes.</span>
+        <span class="cat-first">#1 Gemini Omni 1.2 Flash</span></span></a><a class="cat-card" href="#music-audio">
+        <span class="cat-img"><img src="images/music-audio.webp" alt="Music &amp; Audio" loading="lazy"><span class="card-badge">Editorial picks</span></span>
+        <span class="cat-body"><span class="cat-num">Top 10 · Music &amp; Audio</span>
+        <span class="cat-blurb">No public leaderboard exists — our picks from hands-on review scores.</span>
+        <span class="cat-first">#1 Suno (v5.5)</span></span></a><a class="cat-card" href="#writing">
+        <span class="cat-img"><img src="images/writing.webp" alt="Writing" loading="lazy"></span>
+        <span class="cat-body"><span class="cat-num">Top 10 · Writing</span>
+        <span class="cat-blurb">Creative writing, ranked by human votes on stories and poems.</span>
+        <span class="cat-first">#1 Claude Fable 5.2</span></span></a><a class="cat-card" href="#best-free">
+        <span class="cat-img"><img src="images/best-free.webp" alt="Best Free" loading="lazy"><span class="card-badge">Editorial picks</span></span>
+        <span class="cat-body"><span class="cat-num">Top 10 · Best Free</span>
+        <span class="cat-blurb">The best AI you can use for $0 — ranked by what the free plan really includes.</span>
+        <span class="cat-first">#1 ChatGPT Free</span></span></a><a class="cat-card" href="#open-source">
+        <span class="cat-img"><img src="images/open-source.webp" alt="Open Source" loading="lazy"></span>
+        <span class="cat-body"><span class="cat-num">Top 10 · Open Source</span>
+        <span class="cat-blurb">Open-weights models, ranked on 305 reconciled benchmarks.</span>
+        <span class="cat-first">#1 Kimi K3</span></span></a></div>
+    </section>
+
+    <section class="cat-section" id="chat-reasoning">
+      <div class="cat-head">
+        <img class="cat-thumb" src="images/chat-reasoning.webp" alt="" loading="lazy">
+        <div>
+          <p class="kicker">Top 10 · Chat &amp; Reasoning</p>
+          <h2>Chat &amp; Reasoning</h2>
+          <p class="cat-sub">The overall frontier models, ranked by blind human preference.</p>
+        </div>
+      </div>
+      
+      <p class="sources"><strong>Source:</strong> LMArena (Arena) Text leaderboard — blind head-to-head human preference, style-controlled — as republished by BenchLeader, data as of **Dec 7, 2026** (underlying Arena results dated Nov 22, 2026).<br><strong>Cross-check:</strong> Artificial Analysis Intelligence Index v5 (v5.0.1/v5.0.2), retrieved Dec 7, 2026.</p>
+      <div class="table-wrap"><table class="rank-table">
+        <thead><tr><th class="rank">#</th><th>Model</th><th>Headline score</th><th>Why it ranks here</th><th class="move">Movement</th><th class="cmp">Compare</th></tr></thead>
+        <tbody><tr>
+          <td class="rank"><span class="rank-num medal-1">1</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 4 Carbon</a>
+            <span class="maker">Google</span></td>
+          <td class="score">1527 Elo — LMArena Text</td>
+          <td class="why">The model real users pick most often in blind chat matchups right now.<span class="trend">New Nov 2026 flagship; took the Arena crown on release.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="chat-reasoning" data-rank="1" aria-label="Compare Gemini 4 Carbon"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-2">2</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 4 Argon</a>
+            <span class="maker">Google</span></td>
+          <td class="score">1520 Elo — LMArena Text</td>
+          <td class="why">A near-tie with Carbon; Google holds the top three spots on this board.<span class="trend">New Nov 2026.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="chat-reasoning" data-rank="2" aria-label="Compare Gemini 4 Argon"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-3">3</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 4 Neon</a>
+            <span class="maker">Google</span></td>
+          <td class="score">1512 Elo — LMArena Text</td>
+          <td class="why">Third of the new Gemini 4 family sweep at the top of Arena.<span class="trend">#3 here but #2–3 on the AA Intelligence Index (62) — strong everywhere.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="chat-reasoning" data-rank="3" aria-label="Compare Gemini 4 Neon"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">4</span></td>
+          <td class="model"><a href="https://www.meta.ai" target="_blank" rel="noopener">Muse Wonder</a>
+            <span class="maker">Meta</span></td>
+          <td class="score">1512 Elo — LMArena Text</td>
+          <td class="why">Meta&#x27;s flagship ties Neon — the best non-Google/Anthropic chat model by user votes.<span class="trend">Meta&#x27;s Muse line is new to the top tier in late 2026.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="chat-reasoning" data-rank="4" aria-label="Compare Muse Wonder"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">5</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Opus 5.5</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">1507 Elo — LMArena Text</td>
+          <td class="why">Anthropic&#x27;s chat flagship; also #2 on the new AA Safety Index (80.6).<span class="trend">Steady top-5 presence.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="chat-reasoning" data-rank="5" aria-label="Compare Claude Opus 5.5"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">6</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Fable 5</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">1504 Elo — LMArena Text</td>
+          <td class="why">The original Fable still out-votes most newer rivals in everyday chat.<span class="trend">Superseded by Fable 5.2 but holding rank.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="chat-reasoning" data-rank="6" aria-label="Compare Claude Fable 5"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">7</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Opus 4.6</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">1503 Elo — LMArena Text</td>
+          <td class="why">An older Opus that refuses to leave the top 10 — a sign of how far ahead it was.<span class="trend">Also the #1 coding model (see Coding).</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="chat-reasoning" data-rank="7" aria-label="Compare Claude Opus 4.6"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">8</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Fable 5.2</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">1502 Elo — LMArena Text</td>
+          <td class="why">Only #8 by chat votes — but see the disagreement note below.<span class="trend">**#1 on the Artificial Analysis Intelligence Index v5 at 64.8–65** — the biggest source split on this page.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="chat-reasoning" data-rank="8" aria-label="Compare Claude Fable 5.2"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">9</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Fable 5.1</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">1502 Elo — LMArena Text</td>
+          <td class="why">Effectively tied with 5.2 in chat preference.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="chat-reasoning" data-rank="9" aria-label="Compare Claude Fable 5.1"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">10</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Opus 4.7</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">1501 Elo — LMArena Text</td>
+          <td class="why">Rounds out a top 10 dominated by Google and Anthropic.<span class="trend">Leads Epoch AI&#x27;s fixed-scaffold SWE-bench runs (see Coding).</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="chat-reasoning" data-rank="10" aria-label="Compare Claude Opus 4.7"><span>Compare</span></label></td>
+        </tr></tbody>
+      </table></div>
+      <p class="move-foot"><strong>Movement — NEW:</strong> this is the first published ranking, so there is no previous position to move from. Movement arrows appear from the next update.</p>
+      <p class="compare-hint">Tick up to 3 models anywhere on this page to compare them side by side.</p>
+      <div class="compare-panel" data-panel="chat-reasoning" hidden></div>
+      <aside class="cat-note"><strong>Disagreement note.</strong> Leaderboards split on #1 — LMArena&#x27;s human voters put Gemini 4 Carbon first, while Artificial Analysis&#x27;s benchmark composite puts Claude Fable 5.2 first (65) with Gemini 4 Neon and GPT-6.2 Astra tied behind (62). OpenAI&#x27;s GPT-6.2 Astra ranks #2–3 on the AA Index but far lower on Arena Text (~1467 Elo), so it misses this top 10 on the chat-vote measure. GenMagic&#x27;s &quot;Overall&quot; Arena board shows slightly higher scores for the same models (Carbon 1539) — a different board variant, not an error.</aside>
+    </section><section class="cat-section" id="coding">
+      <div class="cat-head">
+        <img class="cat-thumb" src="images/coding.webp" alt="" loading="lazy">
+        <div>
+          <p class="kicker">Top 10 · Coding</p>
+          <h2>Coding</h2>
+          <p class="cat-sub">Who actually fixes real GitHub issues — SWE-bench Verified.</p>
+        </div>
+      </div>
+      
+      <p class="sources"><strong>Source:</strong> SWE-bench Verified (500 real GitHub issues, graded by repo test suites), scores as synchronized by iternal.ai, current as of **Dec 7, 2026**.<br><strong>Cross-check:</strong> Epoch AI Benchmarking Hub SWE-bench Verified runs (fixed scaffold); Artificial Analysis FrontierCode 2.0.</p>
+      <div class="table-wrap"><table class="rank-table">
+        <thead><tr><th class="rank">#</th><th>Model</th><th>Headline score</th><th>Why it ranks here</th><th class="move">Movement</th><th class="cmp">Compare</th></tr></thead>
+        <tbody><tr>
+          <td class="rank"><span class="rank-num medal-1">1</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Opus 4.6</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">78.7% — SWE-bench Verified</td>
+          <td class="why">Best published score at fixing real GitHub issues; also tops Terminal-Bench (56.8%).<span class="trend">Epoch AI&#x27;s fixed-scaffold runs put the newer Opus 4.7 even higher, at 83.5%.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="coding" data-rank="1" aria-label="Compare Claude Opus 4.6"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-2">2</span></td>
+          <td class="model"><a href="https://chatgpt.com" target="_blank" rel="noopener">GPT-5.4 Pro</a>
+            <span class="maker">OpenAI</span></td>
+          <td class="score">77.8% — SWE-bench Verified</td>
+          <td class="why">Near-tie for #1, and the Aider Polyglot leader (88.0%) for multi-language edits.<span class="trend">Pro tier is very expensive ($30/$180 per 1M) — power at a price.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="coding" data-rank="2" aria-label="Compare GPT-5.4 Pro"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-3">3</span></td>
+          <td class="model"><a href="https://chatgpt.com" target="_blank" rel="noopener">GPT-5.4</a>
+            <span class="maker">OpenAI</span></td>
+          <td class="score">76.9% — SWE-bench Verified</td>
+          <td class="why">Almost the Pro&#x27;s coding skill at a tenth of the price.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="coding" data-rank="3" aria-label="Compare GPT-5.4"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">4</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 3.1 Pro</a>
+            <span class="maker">Google</span></td>
+          <td class="score">75.6% — SWE-bench Verified</td>
+          <td class="why">Google&#x27;s coder is within ~3 points of the leader at $2/$12 per 1M.<span class="trend">The Gemini 4 generation has no published SWE-bench Verified score yet.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="coding" data-rank="4" aria-label="Compare Gemini 3.1 Pro"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">5</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Sonnet 4.6</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">75.2% — SWE-bench Verified</td>
+          <td class="why">Frontier-grade fixing at mid-tier price; strong Terminal-Bench (49.6%).</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="coding" data-rank="5" aria-label="Compare Claude Sonnet 4.6"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">6</span></td>
+          <td class="model"><a href="https://chat.deepseek.com" target="_blank" rel="noopener">DeepSeek V3.2</a>
+            <span class="maker">DeepSeek</span></td>
+          <td class="score">72.6% — SWE-bench Verified</td>
+          <td class="why">The best open-weights coder on this board — and by far the cheapest ($0.28/$0.42).<span class="trend">Open weights closing on the frontier.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="coding" data-rank="6" aria-label="Compare DeepSeek V3.2"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">7</span></td>
+          <td class="model"><a href="https://grok.com" target="_blank" rel="noopener">Grok 4</a>
+            <span class="maker">xAI</span></td>
+          <td class="score">71.4% — SWE-bench Verified</td>
+          <td class="why">xAI&#x27;s entry is a credible agentic coder, top-10 on every coding column it publishes.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="coding" data-rank="7" aria-label="Compare Grok 4"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">8</span></td>
+          <td class="model"><a href="https://www.minimax.io" target="_blank" rel="noopener">MiniMax M2.7</a>
+            <span class="maker">MiniMax</span></td>
+          <td class="score">71.2% — SWE-bench Verified</td>
+          <td class="why">Open-weights and close behind DeepSeek; strong value pick.<span class="trend">MiniMax&#x27;s M-series keeps climbing the coding boards.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="coding" data-rank="8" aria-label="Compare MiniMax M2.7"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">9</span></td>
+          <td class="model"><a href="https://chat.qwen.ai" target="_blank" rel="noopener">Qwen 3.6 Plus</a>
+            <span class="maker">Alibaba</span></td>
+          <td class="score">68.9% — SWE-bench Verified</td>
+          <td class="why">Solid all-round coder from Alibaba&#x27;s Qwen line.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="coding" data-rank="9" aria-label="Compare Qwen 3.6 Plus"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">10</span></td>
+          <td class="model"><a href="https://chat.deepseek.com" target="_blank" rel="noopener">DeepSeek R1</a>
+            <span class="maker">DeepSeek</span></td>
+          <td class="score">68.4% — SWE-bench Verified</td>
+          <td class="why">The reasoning specialist still posts a top-10 repository-fix score, open weights.<span class="trend">Older model, holding on via reasoning strength.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="coding" data-rank="10" aria-label="Compare DeepSeek R1"><span>Compare</span></label></td>
+        </tr></tbody>
+      </table></div>
+      <p class="move-foot"><strong>Movement — NEW:</strong> this is the first published ranking, so there is no previous position to move from. Movement arrows appear from the next update.</p>
+      <p class="compare-hint">Tick up to 3 models anywhere on this page to compare them side by side.</p>
+      <div class="compare-panel" data-panel="coding" hidden></div>
+      <aside class="cat-note"><strong>Disagreement / caution note.</strong> SWE-bench Verified numbers are scaffold-dependent and the benchmark has a known contamination problem (OpenAI&#x27;s audit found frontier models could reproduce some gold patches), so treat the top band (~75–79%) as a tie. The newest frontier models (Claude Fable 5.2, GPT-6.2 Astra, Gemini 4) have no published SWE-bench Verified score yet; on Artificial Analysis&#x27;s FrontierCode 2.0, Fable 5.2 and GPT-6.2 Astra tie for the lead at 49%.</aside>
+    </section><section class="cat-section" id="image-generation">
+      <div class="cat-head">
+        <img class="cat-thumb" src="images/image-generation.webp" alt="" loading="lazy">
+        <div>
+          <p class="kicker">Top 10 · Image Generation</p>
+          <h2>Image Generation</h2>
+          <p class="cat-sub">Text-to-image, ranked by millions of blind human votes.</p>
+        </div>
+      </div>
+      
+      <p class="sources"><strong>Source:</strong> LMArena (Arena) Text-to-Image Arena — blind human votes, 7.1M+ votes — read via Benchmark Almanac on **Dec 6, 2026** (board dated Nov 29, 2026).<br><strong>Cross-check:</strong> Artificial Analysis Image Arena Elo (via 17NAS, data Nov 29, 2026).</p>
+      <div class="table-wrap"><table class="rank-table">
+        <thead><tr><th class="rank">#</th><th>Model</th><th>Headline score</th><th>Why it ranks here</th><th class="move">Movement</th><th class="cmp">Compare</th></tr></thead>
+        <tbody><tr>
+          <td class="rank"><span class="rank-num medal-1">1</span></td>
+          <td class="model"><a href="https://chatgpt.com" target="_blank" rel="noopener">GPT-Image-2.5 Sunburst</a>
+            <span class="maker">OpenAI</span></td>
+          <td class="score">1430 — LMArena Text-to-Image</td>
+          <td class="why">The image model voters pick most; also #1 at image editing (1519).<span class="trend">OpenAI has held the image crown for ~7 months.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="image-generation" data-rank="1" aria-label="Compare GPT-Image-2.5 Sunburst"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-2">2</span></td>
+          <td class="model"><a href="https://chatgpt.com" target="_blank" rel="noopener">GPT-Image-2.6 Sunburst</a>
+            <span class="maker">OpenAI</span></td>
+          <td class="score">1414 — LMArena Text-to-Image</td>
+          <td class="why">The newest GPT-Image; #1 on Artificial Analysis&#x27;s Image Arena (1265 Elo) even though #2 here.<span class="trend">Released Nov 2026 and still gathering votes.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="image-generation" data-rank="2" aria-label="Compare GPT-Image-2.6 Sunburst"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-3">3</span></td>
+          <td class="model"><a href="https://chatgpt.com" target="_blank" rel="noopener">GPT-Image-2.5 Flare</a>
+            <span class="maker">OpenAI</span></td>
+          <td class="score">1397 — LMArena Text-to-Image</td>
+          <td class="why">The Flare variant of 2.5 keeps OpenAI&#x27;s sweep of the podium.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="image-generation" data-rank="3" aria-label="Compare GPT-Image-2.5 Flare"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">4</span></td>
+          <td class="model"><a href="https://chatgpt.com" target="_blank" rel="noopener">GPT-Image-2</a>
+            <span class="maker">OpenAI</span></td>
+          <td class="score">1382 — LMArena Text-to-Image</td>
+          <td class="why">Last generation&#x27;s model still beats every non-OpenAI rival.<span class="trend">Apr 2026 release, aging well.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="image-generation" data-rank="4" aria-label="Compare GPT-Image-2"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">5</span></td>
+          <td class="model"><a href="https://copilot.microsoft.com" target="_blank" rel="noopener">MAI-Image-2.7</a>
+            <span class="maker">Microsoft AI</span></td>
+          <td class="score">1378 — LMArena Text-to-Image</td>
+          <td class="why">The best non-OpenAI image model by human votes; #4 on AA&#x27;s board.<span class="trend">Microsoft&#x27;s MAI line is the clearest challenger — new Nov 2026.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="image-generation" data-rank="5" aria-label="Compare MAI-Image-2.7"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">6</span></td>
+          <td class="model"><a href="https://chatgpt.com" target="_blank" rel="noopener">GPT-Image-2.6 Flare</a>
+            <span class="maker">OpenAI</span></td>
+          <td class="score">1377 — LMArena Text-to-Image</td>
+          <td class="why">Effectively tied with MAI-Image-2.7.<span class="trend">New Nov 2026.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="image-generation" data-rank="6" aria-label="Compare GPT-Image-2.6 Flare"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">7</span></td>
+          <td class="model"><a href="https://copilot.microsoft.com" target="_blank" rel="noopener">MAI-Image-2.6</a>
+            <span class="maker">Microsoft AI</span></td>
+          <td class="score">1329 — LMArena Text-to-Image</td>
+          <td class="why">Microsoft&#x27;s previous generation still sits top-10.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="image-generation" data-rank="7" aria-label="Compare MAI-Image-2.6"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">8</span></td>
+          <td class="model"><a href="https://grok.com" target="_blank" rel="noopener">Grok Imagine Image 2.0</a>
+            <span class="maker">xAI</span></td>
+          <td class="score">1318 — LMArena Text-to-Image</td>
+          <td class="why">xAI&#x27;s image model is the best of the rest — fast and loose with fewer refusals.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="image-generation" data-rank="8" aria-label="Compare Grok Imagine Image 2.0"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">9</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini Nano Banana 2.1</a>
+            <span class="maker">Google</span></td>
+          <td class="score">1305 — LMArena Text-to-Image</td>
+          <td class="why">Google&#x27;s viral Nano Banana line, second generation — beloved for editing, mid-pack for raw generation votes.<span class="trend">Nano Banana Pro (Gemini 3 Pro Image) sits lower at 1246 — voters prefer the 2.1.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="image-generation" data-rank="9" aria-label="Compare Gemini Nano Banana 2.1"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">10</span></td>
+          <td class="model"><a href="https://www.reve.com" target="_blank" rel="noopener">Reve 2.1</a>
+            <span class="maker">Reve</span></td>
+          <td class="score">1302 — LMArena Text-to-Image</td>
+          <td class="why">A small-lab model cracking a top 10 otherwise owned by giants.<span class="trend">Reve 2.0 is right behind at #12 (1268).</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="image-generation" data-rank="10" aria-label="Compare Reve 2.1"><span>Compare</span></label></td>
+        </tr></tbody>
+      </table></div>
+      <p class="move-foot"><strong>Movement — NEW:</strong> this is the first published ranking, so there is no previous position to move from. Movement arrows appear from the next update.</p>
+      <p class="compare-hint">Tick up to 3 models anywhere on this page to compare them side by side.</p>
+      <div class="compare-panel" data-panel="image-generation" hidden></div>
+      <aside class="cat-note"><strong>Disagreement note.</strong> Artificial Analysis&#x27;s Image Arena flips the top two — GPT-Image-2.6 Sunburst leads there (1265 Elo) over 2.5 Sunburst (1228) — while LMArena voters still prefer 2.5 Sunburst. The two scales use different baselines and are not directly comparable.</aside>
+    </section><section class="cat-section" id="video-generation">
+      <div class="cat-head">
+        <img class="cat-thumb" src="images/video-generation.webp" alt="" loading="lazy">
+        <div>
+          <p class="kicker">Top 10 · Video Generation</p>
+          <h2>Video Generation</h2>
+          <p class="cat-sub">Text-to-video, ranked by blind human votes.</p>
+        </div>
+      </div>
+      
+      <p class="sources"><strong>Source:</strong> LMArena (Arena) Text-to-Video Arena — blind human votes — read via Benchmark Almanac on **Dec 6, 2026**.</p>
+      <div class="table-wrap"><table class="rank-table">
+        <thead><tr><th class="rank">#</th><th>Model</th><th>Headline score</th><th>Why it ranks here</th><th class="move">Movement</th><th class="cmp">Compare</th></tr></thead>
+        <tbody><tr>
+          <td class="rank"><span class="rank-num medal-1">1</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini Omni 1.2 Flash</a>
+            <span class="maker">Google</span></td>
+          <td class="score">1541 — LMArena Text-to-Video</td>
+          <td class="why">Google&#x27;s Omni line owns the podium; 1.2 Flash is the current peak of text-to-video.<span class="trend">Released Nov 2026, straight to #1; also #1 on the Image-to-Video board (1510).</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="video-generation" data-rank="1" aria-label="Compare Gemini Omni 1.2 Flash"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-2">2</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini Omni 1.1 Flash</a>
+            <span class="maker">Google</span></td>
+          <td class="score">1514 — LMArena Text-to-Video</td>
+          <td class="why">Last version, still ahead of every rival lab.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="video-generation" data-rank="2" aria-label="Compare Gemini Omni 1.1 Flash"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-3">3</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini Omni Flash</a>
+            <span class="maker">Google</span></td>
+          <td class="score">1511 — LMArena Text-to-Video</td>
+          <td class="why">The original Omni Flash (May 2026) completes a Google 1-2-3.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="video-generation" data-rank="3" aria-label="Compare Gemini Omni Flash"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">4</span></td>
+          <td class="model"><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0</a>
+            <span class="maker">Kuaishou</span></td>
+          <td class="score">1505 — LMArena Text-to-Video</td>
+          <td class="why">The best non-Google video model; also #2 on Image-to-Video (1498).<span class="trend">Kling keeps trading blows with the leaders each generation.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="video-generation" data-rank="4" aria-label="Compare Kling 4.0"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">5</span></td>
+          <td class="model"><a href="https://grok.com" target="_blank" rel="noopener">Grok Imagine Video 1.5</a>
+            <span class="maker">xAI</span></td>
+          <td class="score">1487 — LMArena Text-to-Video</td>
+          <td class="why">xAI&#x27;s video generator ties Seedance 2.5 — strong motion and fast turnaround.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="video-generation" data-rank="5" aria-label="Compare Grok Imagine Video 1.5"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">6</span></td>
+          <td class="model"><a href="https://dreamina.capcut.com" target="_blank" rel="noopener">Dreamina Seedance 2.5</a>
+            <span class="maker">ByteDance</span></td>
+          <td class="score">1487 — LMArena Text-to-Video</td>
+          <td class="why">ByteDance&#x27;s Seedance flagship; #3 on Image-to-Video (1495).<span class="trend">Seedance generations keep landing top-5.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="video-generation" data-rank="6" aria-label="Compare Dreamina Seedance 2.5"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">7</span></td>
+          <td class="model"><a href="https://dreamina.capcut.com" target="_blank" rel="noopener">Dreamina Seedance 2.0</a>
+            <span class="maker">ByteDance</span></td>
+          <td class="score">1480 — LMArena Text-to-Video</td>
+          <td class="why">The previous Seedance still out-scores most labs&#x27; latest.<span class="trend">Feb 2026 release.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="video-generation" data-rank="7" aria-label="Compare Dreamina Seedance 2.0"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">8</span></td>
+          <td class="model"><a href="https://wan.video" target="_blank" rel="noopener">Wan 3.0</a>
+            <span class="maker">Alibaba</span></td>
+          <td class="score">1476 — LMArena Text-to-Video</td>
+          <td class="why">Alibaba&#x27;s Wan line is the strongest open-ecosystem video family.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="video-generation" data-rank="8" aria-label="Compare Wan 3.0"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">9</span></td>
+          <td class="model"><a href="https://www.meta.ai" target="_blank" rel="noopener">Muse Video</a>
+            <span class="maker">Meta</span></td>
+          <td class="score">1458 — LMArena Text-to-Video</td>
+          <td class="why">Meta&#x27;s video entry ties SkyReels at the edge of the top 10.<span class="trend">New Jul 2026 entrant.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="video-generation" data-rank="9" aria-label="Compare Muse Video"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">10</span></td>
+          <td class="model"><a href="https://www.skyreels.ai" target="_blank" rel="noopener">SkyReels V4</a>
+            <span class="maker">Skywork</span></td>
+          <td class="score">1458 — LMArena Text-to-Video</td>
+          <td class="why">A smaller lab holding a top-10 spot against Google and ByteDance.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="video-generation" data-rank="10" aria-label="Compare SkyReels V4"><span>Compare</span></label></td>
+        </tr></tbody>
+      </table></div>
+      <p class="move-foot"><strong>Movement — NEW:</strong> this is the first published ranking, so there is no previous position to move from. Movement arrows appear from the next update.</p>
+      <p class="compare-hint">Tick up to 3 models anywhere on this page to compare them side by side.</p>
+      <div class="compare-panel" data-panel="video-generation" hidden></div>
+      <aside class="cat-note"><strong>Trend note.</strong> The former headline act has fallen hard — OpenAI&#x27;s Sora 2 Pro sits at #14 (1368) and Veo 3.1 at #15 (1364) on this board. Google&#x27;s Omni family replaced them in a single generation.</aside>
+    </section><section class="cat-section" id="music-audio">
+      <div class="cat-head">
+        <img class="cat-thumb" src="images/music-audio.webp" alt="" loading="lazy">
+        <div>
+          <p class="kicker">Top 10 · Music &amp; Audio</p>
+          <h2>Music &amp; Audio</h2>
+          <p class="cat-sub">No public leaderboard exists — our picks from hands-on review scores.</p>
+        </div>
+      </div>
+      <p class="editorial-note"><strong>Editorial picks</strong> — no public leaderboard exists for this category. These are our picks, synthesised from named hands-on review scores (see Methodology), not benchmark data.</p>
+      <p class="sources"><strong>Source:</strong> </p>
+      <div class="table-wrap"><table class="rank-table">
+        <thead><tr><th class="rank">#</th><th>Model</th><th>Headline score</th><th>Why it ranks here</th><th class="move">Movement</th><th class="cmp">Compare</th></tr></thead>
+        <tbody><tr>
+          <td class="rank"><span class="rank-num medal-1">1</span></td>
+          <td class="model"><a href="https://suno.com" target="_blank" rel="noopener">Suno (v5.5)</a>
+            <span class="maker">Suno, Inc.</span></td>
+          <td class="score">9.3/10 — iTechGuides; 92/100 — Official AI Rankings</td>
+          <td class="why">The most convincing AI vocals in the field, a real built-in DAW (Suno Studio), and you can still download what you make.<span class="trend">Crossed 2M paid subscribers; still the category&#x27;s pace-setter.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="music-audio" data-rank="1" aria-label="Compare Suno (v5.5)"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-2">2</span></td>
+          <td class="model"><a href="https://elevenlabs.io" target="_blank" rel="noopener">ElevenLabs Music (v2)</a>
+            <span class="maker">ElevenLabs</span></td>
+          <td class="score">87/100 — Official AI Rankings (#2); 8.8/10 — iTechGuides</td>
+          <td class="why">Trained on licensed data and cleared for commercial use — the safe pick for ads and brand work.<span class="trend">Music v2 (May 2026) can switch genres mid-track; the surprise riser of 2026.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="music-audio" data-rank="2" aria-label="Compare ElevenLabs Music (v2)"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-3">3</span></td>
+          <td class="model"><a href="https://www.udio.com" target="_blank" rel="noopener">Udio (Allegro)</a>
+            <span class="maker">Uncharted Labs</span></td>
+          <td class="score">9.1/10 — iTechGuides</td>
+          <td class="why">Best raw instrumental fidelity and surgical inpainting editing — when you can use it.<span class="trend">**Downloads frozen** under its Universal Music licensing transition; several reviewers now rank it below ElevenLabs for that reason alone.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="music-audio" data-rank="3" aria-label="Compare Udio (Allegro)"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">4</span></td>
+          <td class="model"><a href="https://www.mureka.ai" target="_blank" rel="noopener">Mureka</a>
+            <span class="maker">Mureka</span></td>
+          <td class="score">8.9/10 — iTechGuides</td>
+          <td class="why">Strong songs with a genuinely usable free plan.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="music-audio" data-rank="4" aria-label="Compare Mureka"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">5</span></td>
+          <td class="model"><a href="https://github.com/ace-step/ACE-Step" target="_blank" rel="noopener">ACE-Step Studio</a>
+            <span class="maker">ACE-Step (open)</span></td>
+          <td class="score">8.7/10 — iTechGuides</td>
+          <td class="why">The open option punching into the top 5 — free, and you own the pipeline.<span class="trend">Open music models are closing the gap.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="music-audio" data-rank="5" aria-label="Compare ACE-Step Studio"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">6</span></td>
+          <td class="model"><a href="https://stableaudio.com" target="_blank" rel="noopener">Stable Audio 2.5</a>
+            <span class="maker">Stability AI</span></td>
+          <td class="score">Top-5 pick — AIWiki (producers/enterprise)</td>
+          <td class="why">Licensed instrumental beds built for producers and enterprise use.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="music-audio" data-rank="6" aria-label="Compare Stable Audio 2.5"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">7</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Lyria 3</a>
+            <span class="maker">Google DeepMind</span></td>
+          <td class="score">Top-5 pick — AIWiki</td>
+          <td class="why">Google&#x27;s music model, bundled into Gemini and Vertex workflows.<span class="trend">Lyria 3 / 3 Pro landed Mar 2026.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="music-audio" data-rank="7" aria-label="Compare Lyria 3"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">8</span></td>
+          <td class="model"><a href="https://www.aiva.ai" target="_blank" rel="noopener">AIVA</a>
+            <span class="maker">AIVA</span></td>
+          <td class="score">Specialist pick — Cocowork (orchestral/film)</td>
+          <td class="why">The orchestral and film-score specialist, with MIDI export for DAW work.<span class="trend">Long-running niche leader.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="music-audio" data-rank="8" aria-label="Compare AIVA"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">9</span></td>
+          <td class="model"><a href="https://mubert.com" target="_blank" rel="noopener">Mubert</a>
+            <span class="maker">Mubert</span></td>
+          <td class="score">Specialist pick — Cocowork (adaptive/streaming)</td>
+          <td class="why">Adaptive generated music for streams, apps and marketing, with API access.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="music-audio" data-rank="9" aria-label="Compare Mubert"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">10</span></td>
+          <td class="model"><a href="https://soundraw.io" target="_blank" rel="noopener">Soundraw</a>
+            <span class="maker">Soundraw</span></td>
+          <td class="score">Specialist pick — Cocowork (royalty-free video)</td>
+          <td class="why">The simple royalty-free option for YouTube and podcast beds.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="music-audio" data-rank="10" aria-label="Compare Soundraw"><span>Compare</span></label></td>
+        </tr></tbody>
+      </table></div>
+      <p class="move-foot"><strong>Movement — NEW:</strong> this is the first published ranking, so there is no previous position to move from. Movement arrows appear from the next update.</p>
+      <p class="compare-hint">Tick up to 3 models anywhere on this page to compare them side by side.</p>
+      <div class="compare-panel" data-panel="music-audio" hidden></div>
+      <aside class="cat-note"><strong>Disagreement note.</strong> iTechGuides ranks Udio #2 on quality (9.1), while Official AI Rankings drops it behind ElevenLabs because the export freeze makes it &quot;a demo tool, not a production tool.&quot; Both agree Suno is #1.</aside>
+    </section><section class="cat-section" id="writing">
+      <div class="cat-head">
+        <img class="cat-thumb" src="images/writing.webp" alt="" loading="lazy">
+        <div>
+          <p class="kicker">Top 10 · Writing</p>
+          <h2>Writing</h2>
+          <p class="cat-sub">Creative writing, ranked by human votes on stories and poems.</p>
+        </div>
+      </div>
+      
+      <p class="sources"><strong>Source:</strong> LMArena (Arena) Creative Writing leaderboard — pairwise human votes on stories, poems and creative prompts, style-controlled — as republished by BenchLeader, data as of **Dec 7, 2026** (Arena results dated Nov 22, 2026).</p>
+      <div class="table-wrap"><table class="rank-table">
+        <thead><tr><th class="rank">#</th><th>Model</th><th>Headline score</th><th>Why it ranks here</th><th class="move">Movement</th><th class="cmp">Compare</th></tr></thead>
+        <tbody><tr>
+          <td class="rank"><span class="rank-num medal-1">1</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Fable 5.2</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">1525 Elo — LMArena Creative Writing</td>
+          <td class="why">The creative-writing champion: voters pick its stories and poems over everything else.<span class="trend">Also #1 on the AA Intelligence Index — a rare double crown.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="writing" data-rank="1" aria-label="Compare Claude Fable 5.2"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-2">2</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 4 Argon</a>
+            <span class="maker">Google</span></td>
+          <td class="score">1521 Elo — LMArena Creative Writing</td>
+          <td class="why">Four points off the lead — effectively a tie at the top.<span class="trend">The un-style-controlled board flips Argon&#x27;s sibling Carbon to #1 (1535); see note.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="writing" data-rank="2" aria-label="Compare Gemini 4 Argon"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-3">3</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Opus 5.5</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">1518 Elo — LMArena Creative Writing</td>
+          <td class="why">Anthropic&#x27;s flagship prose is a hair behind its own Fable line.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="writing" data-rank="3" aria-label="Compare Claude Opus 5.5"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">4</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 4 Carbon</a>
+            <span class="maker">Google</span></td>
+          <td class="score">1518 Elo — LMArena Creative Writing</td>
+          <td class="why">Tied with Opus 5.5 here; #1 on the raw (non-style-controlled) board.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="writing" data-rank="4" aria-label="Compare Gemini 4 Carbon"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">5</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 4 Neon</a>
+            <span class="maker">Google</span></td>
+          <td class="score">1504 Elo — LMArena Creative Writing</td>
+          <td class="why">Google places three models in the writing top 5.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="writing" data-rank="5" aria-label="Compare Gemini 4 Neon"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">6</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Fable 5</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">1501 Elo — LMArena Creative Writing</td>
+          <td class="why">The first Fable still writes at a top-6 level.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="writing" data-rank="6" aria-label="Compare Claude Fable 5"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">7</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Opus 4.6</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">1498 Elo — LMArena Creative Writing</td>
+          <td class="why">Older Opus, still elite prose — Anthropic holds half this list.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="writing" data-rank="7" aria-label="Compare Claude Opus 4.6"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">8</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 4 Hydrogen</a>
+            <span class="maker">Google</span></td>
+          <td class="score">1492 Elo — LMArena Creative Writing</td>
+          <td class="why">The smaller Gemini 4 sibling — also the model on Gemini&#x27;s free tier (see Best Free).</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="writing" data-rank="8" aria-label="Compare Gemini 4 Hydrogen"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">9</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Fable 5.1</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">1492 Elo — LMArena Creative Writing</td>
+          <td class="why">Tied with Hydrogen; the Fable family&#x27;s depth is the story of this board.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="writing" data-rank="9" aria-label="Compare Claude Fable 5.1"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">10</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 3.8 Flash</a>
+            <span class="maker">Google</span></td>
+          <td class="score">1490 Elo — LMArena Creative Writing</td>
+          <td class="why">A fast, cheap Flash model out-writing most flagships.<span class="trend">Flash-class models keep invading the top 10.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="writing" data-rank="10" aria-label="Compare Gemini 3.8 Flash"><span>Compare</span></label></td>
+        </tr></tbody>
+      </table></div>
+      <p class="move-foot"><strong>Movement — NEW:</strong> this is the first published ranking, so there is no previous position to move from. Movement arrows appear from the next update.</p>
+      <p class="compare-hint">Tick up to 3 models anywhere on this page to compare them side by side.</p>
+      <div class="compare-panel" data-panel="writing" hidden></div>
+      <aside class="cat-note"><strong>Disagreement note.</strong> On the raw Arena board without style control (via Noometry/GenMagic, same Nov 22, 2026 data), Gemini 4 Carbon leads at 1535 and Fable 5.2 drops to ~1511 — style control is what puts Fable 5.2 on top. OpenAI&#x27;s best (GPT-6.2 Astra, 1471) sits at #17–22 on this board.</aside>
+    </section><section class="cat-section" id="best-free">
+      <div class="cat-head">
+        <img class="cat-thumb" src="images/best-free.webp" alt="" loading="lazy">
+        <div>
+          <p class="kicker">Top 10 · Best Free</p>
+          <h2>Best Free</h2>
+          <p class="cat-sub">The best AI you can use for $0 — ranked by what the free plan really includes.</p>
+        </div>
+      </div>
+      <p class="editorial-note"><strong>Editorial picks</strong> — no public leaderboard exists for this category. These are our picks, synthesised from named hands-on review scores (see Methodology), not benchmark data.</p>
+      <p class="sources"><strong>Source:</strong> </p>
+      <div class="table-wrap"><table class="rank-table">
+        <thead><tr><th class="rank">#</th><th>Model</th><th>Headline score</th><th>Why it ranks here</th><th class="move">Movement</th><th class="cmp">Compare</th></tr></thead>
+        <tbody><tr>
+          <td class="rank"><span class="rank-num medal-1">1</span></td>
+          <td class="model"><a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT Free</a>
+            <span class="maker">OpenAI</span></td>
+          <td class="score">Unlimited everyday chat (GPT-6), web search, file uploads, image creation — TechPilot&#x27;s #1 free pick</td>
+          <td class="why">The most complete free AI for most people: chat, search, images and files in one place.<span class="trend">Free tier keeps absorbing paid features.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="best-free" data-rank="1" aria-label="Compare ChatGPT Free"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-2">2</span></td>
+          <td class="model"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini (free)</a>
+            <span class="maker">Google</span></td>
+          <td class="score">Gemini 4 Hydrogen, Deep Research, image generation/editing, Gemini Live, Canvas, 15 GB storage</td>
+          <td class="why">The most generous free plan of the big three — Deep Research free is unmatched.<span class="trend">Grovant rates it the best free chatbot outright; Hydrogen scores 1492 on Arena Creative Writing.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="best-free" data-rank="2" aria-label="Compare Gemini (free)"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-3">3</span></td>
+          <td class="model"><a href="https://claude.ai" target="_blank" rel="noopener">Claude Free</a>
+            <span class="maker">Anthropic</span></td>
+          <td class="score">Sonnet/Haiku models, web search, Artifacts, Projects; limits reset every 5 hours</td>
+          <td class="why">The free pick for writing and long documents — frontier prose quality at $0.<span class="trend">Free tier now includes connectors and file creation.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="best-free" data-rank="3" aria-label="Compare Claude Free"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">4</span></td>
+          <td class="model"><a href="https://chat.deepseek.com" target="_blank" rel="noopener">DeepSeek</a>
+            <span class="maker">DeepSeek</span></td>
+          <td class="score">V4.1 Flash (and V4 Pro per TechRadar) chat, no paid chat plan, no published cap</td>
+          <td class="why">The only major chatbot with nothing to upsell — free, full-strength reasoning.<span class="trend">Its open-weights sibling scores 66.4 on the BenchLeader open index (see Open Source).</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="best-free" data-rank="4" aria-label="Compare DeepSeek"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">5</span></td>
+          <td class="model"><a href="https://copilot.microsoft.com" target="_blank" rel="noopener">Microsoft Copilot (free)</a>
+            <span class="maker">Microsoft</span></td>
+          <td class="score">Chat, web-grounded answers, image creation, free Office apps on the web</td>
+          <td class="why">Best free option for Windows/Office users.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="best-free" data-rank="5" aria-label="Compare Microsoft Copilot (free)"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">6</span></td>
+          <td class="model"><a href="https://www.perplexity.ai" target="_blank" rel="noopener">Perplexity (free)</a>
+            <span class="maker">Perplexity</span></td>
+          <td class="score">3 Pro Searches/day, 1 Research query/month, cited answers</td>
+          <td class="why">The free research tool — answers with sources you can check.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="best-free" data-rank="6" aria-label="Compare Perplexity (free)"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">7</span></td>
+          <td class="model"><a href="https://grok.com" target="_blank" rel="noopener">Grok (free tier)</a>
+            <span class="maker">xAI</span></td>
+          <td class="score">Limited free tier on grok.com; paid from $8/mo</td>
+          <td class="why">Free access to xAI&#x27;s models and X&#x27;s live conversation.<span class="trend">Pricing restructured Oct 2026.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="best-free" data-rank="7" aria-label="Compare Grok (free tier)"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">8</span></td>
+          <td class="model"><a href="https://chat.mistral.ai" target="_blank" rel="noopener">Mistral (Le Chat, free)</a>
+            <span class="maker">Mistral AI</span></td>
+          <td class="score">Free plan with messages, web search, coding sessions, image gen, 100+ connectors</td>
+          <td class="why">The European option — fast, capable, generous connectors on free.<span class="trend">Renamed from Le Chat in 2026.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="best-free" data-rank="8" aria-label="Compare Mistral (Le Chat, free)"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">9</span></td>
+          <td class="model"><a href="https://www.meta.ai" target="_blank" rel="noopener">Meta AI</a>
+            <span class="maker">Meta</span></td>
+          <td class="score">Free inside WhatsApp, Instagram and Facebook; Muse models</td>
+          <td class="why">Zero-install AI where billions already chat.<span class="trend">Paid Meta One tier ($7.99) now exists above the free core.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="best-free" data-rank="9" aria-label="Compare Meta AI"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">10</span></td>
+          <td class="model"><a href="https://duck.ai" target="_blank" rel="noopener">Duck.ai</a>
+            <span class="maker">DuckDuckGo</span></td>
+          <td class="score">Free chat with frontier models, no account required</td>
+          <td class="why">The privacy pick: real models, no sign-up, no chat retention pitch.</td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="best-free" data-rank="10" aria-label="Compare Duck.ai"><span>Compare</span></label></td>
+        </tr></tbody>
+      </table></div>
+      <p class="move-foot"><strong>Movement — NEW:</strong> this is the first published ranking, so there is no previous position to move from. Movement arrows appear from the next update.</p>
+      <p class="compare-hint">Tick up to 3 models anywhere on this page to compare them side by side.</p>
+      <div class="compare-panel" data-panel="best-free" hidden></div>
+      <aside class="cat-note"><strong>Note.</strong> Free tiers change constantly and most vendors don&#x27;t publish exact limits; the inclusions above are as documented on Dec 1–3, 2026. Google Flow (50 free video credits/day, per TechPilot) is the notable free *video* extra.</aside>
+    </section><section class="cat-section" id="open-source">
+      <div class="cat-head">
+        <img class="cat-thumb" src="images/open-source.webp" alt="" loading="lazy">
+        <div>
+          <p class="kicker">Top 10 · Open Source</p>
+          <h2>Open Source</h2>
+          <p class="cat-sub">Open-weights models, ranked on 305 reconciled benchmarks.</p>
+        </div>
+      </div>
+      
+      <p class="sources"><strong>Source:</strong> BenchLeader &quot;Best open-weights LLM&quot; index (reconciles 305 benchmarks from 52 publishers; downloadable-weights models only), data as of **Dec 7, 2026**.<br><strong>Cross-check:</strong> Artificial Analysis Intelligence Index v5 open-weights scores (via LMSpedia, Dec 4, 2026).</p>
+      <div class="table-wrap"><table class="rank-table">
+        <thead><tr><th class="rank">#</th><th>Model</th><th>Headline score</th><th>Why it ranks here</th><th class="move">Movement</th><th class="cmp">Compare</th></tr></thead>
+        <tbody><tr>
+          <td class="rank"><span class="rank-num medal-1">1</span></td>
+          <td class="model"><a href="https://huggingface.co/moonshotai" target="_blank" rel="noopener">Kimi K3</a>
+            <span class="maker">Moonshot AI</span></td>
+          <td class="score">71.6 — BenchLeader Open-Weights Index</td>
+          <td class="why">The strongest downloadable model on independent benchmarks right now.<span class="trend">2.8T parameters — downloadable, but server-farm scale to run.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="open-source" data-rank="1" aria-label="Compare Kimi K3"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-2">2</span></td>
+          <td class="model"><a href="https://huggingface.co/moonshotai" target="_blank" rel="noopener">Kimi K3.1 Pro</a>
+            <span class="maker">Moonshot AI</span></td>
+          <td class="score">71.5 — BenchLeader Open-Weights Index</td>
+          <td class="why">A statistical tie with K3 here — and the AA Index leader (see note).<span class="trend">**#1 open model on the AA Intelligence Index v5 at ~46–47.**</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="open-source" data-rank="2" aria-label="Compare Kimi K3.1 Pro"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num medal-3">3</span></td>
+          <td class="model"><a href="https://huggingface.co/tencent" target="_blank" rel="noopener">Hy4</a>
+            <span class="maker">Tencent</span></td>
+          <td class="score">67.6 — BenchLeader Open-Weights Index</td>
+          <td class="why">Frontier-class open weights under Apache 2.0 — the most permissive license at this level.<span class="trend">Tencent&#x27;s Hy line arrived at the top fast.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="open-source" data-rank="3" aria-label="Compare Hy4"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">4</span></td>
+          <td class="model"><a href="https://huggingface.co/deepseek-ai" target="_blank" rel="noopener">DeepSeek V4.1 Flash 1017</a>
+            <span class="maker">DeepSeek</span></td>
+          <td class="score">66.4 — BenchLeader Open-Weights Index</td>
+          <td class="why">MIT-licensed, 202 tok/s, $0.525/M — the speed-and-price king of the top tier.<span class="trend">DeepSeek remains the value benchmark for open weights.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="open-source" data-rank="4" aria-label="Compare DeepSeek V4.1 Flash 1017"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">5</span></td>
+          <td class="model"><a href="https://www.meta.ai" target="_blank" rel="noopener">Muse Spark Open</a>
+            <span class="maker">Meta</span></td>
+          <td class="score">65.3 — BenchLeader Open-Weights Index</td>
+          <td class="why">Meta&#x27;s open Muse variant is the fastest of the top 15 (209 tok/s).<span class="trend">Meta split Muse into closed flagship + open release.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="open-source" data-rank="5" aria-label="Compare Muse Spark Open"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">6</span></td>
+          <td class="model"><a href="https://www.stepfun.com" target="_blank" rel="noopener">Step 5</a>
+            <span class="maker">StepFun</span></td>
+          <td class="score">65.1 — BenchLeader Open-Weights Index</td>
+          <td class="why">StepFun&#x27;s agentic open model, tied with GLM 5.3 Flash.<span class="trend">Also appears on the main Arena board (1444 Elo).</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="open-source" data-rank="6" aria-label="Compare Step 5"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">7</span></td>
+          <td class="model"><a href="https://huggingface.co/zai-org" target="_blank" rel="noopener">GLM 5.3 Flash</a>
+            <span class="maker">Z.ai (Zhipu AI)</span></td>
+          <td class="score">65.1 — BenchLeader Open-Weights Index</td>
+          <td class="why">MIT-licensed multimodal coder at $0.238/M — cheapest strong open model here.<span class="trend">The full GLM-5.3 (custom license) is #11 at 63.5.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="open-source" data-rank="7" aria-label="Compare GLM 5.3 Flash"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">8</span></td>
+          <td class="model"><a href="https://thinkingmachines.ai" target="_blank" rel="noopener">Inkling 2 Small</a>
+            <span class="maker">Thinking Machines</span></td>
+          <td class="score">64.8 — BenchLeader Open-Weights Index</td>
+          <td class="why">A top-10 open debut from Thinking Machines.<span class="trend">New entrant in late 2026.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="open-source" data-rank="8" aria-label="Compare Inkling 2 Small"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">9</span></td>
+          <td class="model"><a href="https://huggingface.co/moonshotai" target="_blank" rel="noopener">Kimi K2.6</a>
+            <span class="maker">Moonshot AI</span></td>
+          <td class="score">64.4 — BenchLeader Open-Weights Index</td>
+          <td class="why">Moonshot places three models in the open top 10.<span class="trend">The K2 line is being eclipsed by K3 but still ranks.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="open-source" data-rank="9" aria-label="Compare Kimi K2.6"><span>Compare</span></label></td>
+        </tr><tr>
+          <td class="rank"><span class="rank-num">10</span></td>
+          <td class="model"><a href="https://huggingface.co/tencent" target="_blank" rel="noopener">Hy4 Preview</a>
+            <span class="maker">Tencent</span></td>
+          <td class="score">63.6 — BenchLeader Open-Weights Index</td>
+          <td class="why">The preview build of Hy4 still holds a top-10 slot on its own.<span class="trend">Superseded by the full Hy4 at #3.</span></td>
+          <td class="move"><span class="movement new">NEW</span></td>
+          <td class="cmp"><label class="cmp-label"><input type="checkbox" data-cat="open-source" data-rank="10" aria-label="Compare Hy4 Preview"><span>Compare</span></label></td>
+        </tr></tbody>
+      </table></div>
+      <p class="move-foot"><strong>Movement — NEW:</strong> this is the first published ranking, so there is no previous position to move from. Movement arrows appear from the next update.</p>
+      <p class="compare-hint">Tick up to 3 models anywhere on this page to compare them side by side.</p>
+      <div class="compare-panel" data-panel="open-source" hidden></div>
+      <aside class="cat-note"><strong>Disagreement note.</strong> The two indexes crown different Moonshots — BenchLeader&#x27;s composite puts Kimi K3 first (71.6), while Artificial Analysis has no v5 score listed for K3 and rates K3.1 Pro the top open model (~46–47). Practical self-hosting picks differ again: Unite.AI&#x27;s December list leads with Qwen3.8-27B and Gemma 4 (smaller, Apache 2.0, actually runnable), and GeoToolbox picks GLM-5.3 for agentic coding — the giants at the top of this table need serious hardware.</aside>
+    </section>
+
+    <section id="compare-view" class="compare-view" hidden>
+      <h2>Compare models</h2>
+      <p class="compare-view-sub">Side by side, up to 3 models from any categories.</p>
+      <div id="compare-table-wrap"></div>
+    </section>
+
+    <section id="methodology" class="methodology">
+      <h2>Methodology</h2>
+      <p class="kicker">How these rankings were compiled</p>
+      <ol class="method-list">
+        <li><strong>Public benchmarks first.</strong> Where a public leaderboard exists, the ranking follows it: LMArena (Arena) human-vote boards for chat, writing, image and video; SWE-bench Verified for coding; BenchLeader's open-weights index for open source. The headline score on every row names its benchmark, and the source line under each table names the primary and cross-check sources.</li>
+        <li><strong>One entry per distinct model.</strong> The best configuration of a model is listed once, unless configurations are sold as separate products.</li>
+        <li><strong>Disagreements are shown, not averaged away.</strong> When two reputable sources crown different winners — for example LMArena vs Artificial Analysis on the chat crown — the note under that table says so.</li>
+        <li><strong>Two categories are editorial.</strong> Music &amp; Audio and Best Free have no public leaderboard, so they are editorial picks synthesised from named hands-on review scores (iTechGuides, Official AI Rankings, AIWiki, Cocowork for music; TechPilot and Grovant for free tiers). They are labelled as editorial on the card, the table and here — they are not benchmark data.</li>
+        <li><strong>Scores are a snapshot, not a verdict.</strong> Rankings move fast: new models land, benchmarks update, free tiers change. The freshness stamp at the top governs — anything here is as of December 7, 2026. Treat close scores (for example the ~75–79% band at the top of SWE-bench Verified) as effectively tied.</li>
+      </ol>
+      <p class="disclaimer">Disclaimer: benchmark scores come from the public sources cited per category and are reproduced as published. Model names, prices and free-tier inclusions change without notice — check the linked official page before choosing. Extreme Top 10 is an independent ranking; it is not affiliated with any model maker.</p>
+      <h3>All sources</h3>
+      <p class="sources-list">LMArena / Arena leaderboards (Text, Creative Writing, Text-to-Image, Text-to-Video) via BenchLeader, Benchmark Almanac, GenMagic, Noometry, 17NAS, Trendarium · Artificial Analysis Intelligence Index v5, Safety Index, FrontierCode 2.0, Image Arena · SWE-bench Verified via iternal.ai and Epoch AI Benchmarking Hub · BenchLeader Best Open-Weights LLM index · Music (editorial): iTechGuides, Official AI Rankings, AIWiki, Cocowork · Best Free (editorial): TechPilot, Grovant, Simular, MasaI School — all citing vendors' own plan pages. All retrieved December 7, 2026 unless noted per category.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <p><strong>EXTREME TOP 10</strong> — the best AI models, ranked from real benchmark data.</p>
+    <p class="foot-note">Rankings as of December 7, 2026 · <a href="#methodology">Methodology</a> · <a href="#categories">All categories</a></p>
+  </div>
+</footer>
+
+<div class="compare-tray" id="compare-tray" hidden>
+  <span class="tray-text" id="tray-text"></span>
+  <button class="btn btn-small" id="tray-view" type="button">Compare now</button>
+  <button class="btn btn-ghost btn-small" id="tray-clear" type="button">Clear</button>
+</div>
+
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
